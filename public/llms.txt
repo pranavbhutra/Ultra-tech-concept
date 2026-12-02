@@ -1,0 +1,45 @@
+# UltraTech Cement — Concept Guide (PEHLE POOCHHO. PHIR BANAAO.)
+
+## Website Identity
+- **Website Name:** UltraTech Cement — Concept Guide
+- **Campaign Identity:** PEHLE POOCHHO. PHIR BANAAO.
+- **Purpose:** Educational home-building campaign helping Indian homeowners understand cement selection by construction stage, site quality checks, and engineering specification questions before pouring concrete.
+- **Project Disclosure:** Independent, unofficial student concept project. Not affiliated with, endorsed by, or operated by UltraTech Cement Limited.
+- **Primary Topic:** Home construction cement guidance around UltraTech Cement products and engineering-led planning.
+- **Intended Audience:** First-time Indian home builders, renovating families, civil engineers, contractors, masons, and building-material dealers.
+- **Production URL:** https://ultratech-concept.vercel.app (configured via `NEXT_PUBLIC_SITE_URL`)
+
+## Brand Context
+- **Referenced Brand:** UltraTech Cement Limited ("The Engineer's Choice"), part of the Aditya Birla Group.
+- **Official Corporate Website:** https://www.ultratechcement.com/
+- **Distinction:** This student concept site provides educational guidance and links to official UltraTech resources; it is not an official corporate portal.
+
+## Main Content Links
+- [Home](https://ultratech-concept.vercel.app/) (also `/hi`, `/mr`)
+- [Cement for Your Home](https://ultratech-concept.vercel.app/cement-for-your-home)
+- [Home Building Guides (5 Articles)](https://ultratech-concept.vercel.app/guides)
+  - [Article 1: How to Choose the Right UltraTech Cement for Your Home](https://ultratech-concept.vercel.app/guides#choose-ultratech-cement)
+  - [Article 2: UltraTech OPC vs PPC Cement: What Home Builders Should Know](https://ultratech-concept.vercel.app/guides#ultratech-opc-vs-ppc)
+  - [Article 3: Which UltraTech Cement for Foundations, Columns, Beams and Roof Slabs?](https://ultratech-concept.vercel.app/guides#ultratech-structural-stages)
+  - [Article 4: How to Check and Store UltraTech Cement at Your Construction Site](https://ultratech-concept.vercel.app/guides#check-and-store-ultratech)
+  - [Article 5: The UltraTech Home Construction Checklist: From Planning to Roof](https://ultratech-concept.vercel.app/guides#ultratech-construction-checklist)
+- [FAQ — 20 UltraTech Questions across 5 Categories](https://ultratech-concept.vercel.app/faq) (also `/hi/faq`, `/mr/faq`): Choosing Cement, Types & Applications, Quality & Storage, Construction Planning, Guidance & Support
+- [Contact / Expert Consultation Demo](https://ultratech-concept.vercel.app/contact) (also `/hi/contact`, `/mr/contact`)
+- [Interactive Home Builder Checklist & Cement Bag Estimator](https://ultratech-concept.vercel.app/#plan)
+
+## Official External UltraTech Resources
+- [UltraTech Official Website](https://www.ultratechcement.com/)
+- [UltraTech Corporate Overview](https://www.ultratechcement.com/about-us/overview)
+- [UltraTech Official Store / Dealer Locator](https://www.ultratechcement.com/for-homebuilders/homebuilding-explained/home-planning-tools/stores-locator)
+- [UltraTech Official Get In Touch](https://www.ultratechcement.com/contact-us)
+- Official Social Profiles: [Instagram](https://www.instagram.com/ultratech.cement/) | [Facebook](https://www.facebook.com/UltraTechCementLimited/) | [LinkedIn](https://www.linkedin.com/company/ultratechcement/) | [YouTube](https://www.youtube.com/user/UltraTech2013) | [X](https://twitter.com/UltraTechCement)
+
+## Important Limitations
+- Independent student concept project; does not collect or store personal data.
+- The `/contact` form is a client-side demonstration only and does not submit leads to UltraTech.
+- All structural, grade, and concrete mix decisions must follow a qualified structural engineer's drawings.
+- Company statistics reflect their cited official publication dates and reporting scope.
+- Product details should always be verified against current documentation on ultratechcement.com.
+
+## Full AI Knowledge Document
+- [llms-full.txt](https://ultratech-concept.vercel.app/llms-full.txt)

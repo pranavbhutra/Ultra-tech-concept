@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Home",
+    "cement": "Cement for Your Home",
+    "guides": "Home Building Guides",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "common": {
+    "ctaPrimary": "Get Expert Consultation",
+    "ctaRequest": "Request Free Expert Consultation",
+    "lastUpdated": "Last updated: December 2026",
+    "consentMessage": "We use basic analytics cookies to measure site usage (consent required before loading GTM). Your checklist stays in your browser.",
+    "consentAccept": "Accept Analytics",
+    "consentDecline": "Decline"
+  },
+  "home": {
+    "heroTitle": "Ghar banane se pehle, sahi sawaal poochhiye.",
+    "heroSubtitle": "Aapka ghar ek baar banta hai. Understand which cement fits each stage, check your site readiness, and talk to an engineer before you pour.",
+    "heroSecondary": "Explore the home building guides",
+    "engineerStripTitle": "Backed by UltraTech engineering guidance",
+    "engineerStripItems": [
+      {
+        "label": "The Engineer's Choice",
+        "detail": "UltraTech Cement offers OPC and PPC products tailored to structural drawings, concrete specifications, and site conditions."
+      },
+      {
+        "label": "Stage-by-stage clarity",
+        "detail": "Understand what to ask your structural engineer for foundation, RCC construction, roof slab, and wall plastering."
+      },
+      {
+        "label": "Authorised quality & support",
+        "detail": "Verify UltraTech packaging and batch details on site, buy from authorised dealers, and use official Get In Touch channels."
+      }
+    ],
+    "worriesTitle": "Three worries every home builder faces",
+    "worries": [
+      {
+        "title": "Preventing cracks before they start",
+        "reassurance": "Right cement selection, proper water-cement ratio, and 7–14 days of curing keep walls and slabs sound.",
+        "linkText": "Read crack prevention guide",
+        "href": "/guides#avoid-cracks"
+      },
+      {
+        "title": "Stopping dampness and water leakage",
+        "reassurance": "Dense concrete in the roof slab and careful plastering protect your home through heavy monsoons.",
+        "linkText": "See slab & leakage tips",
+        "href": "/guides#avoid-cracks"
+      },
+      {
+        "title": "Long-term structural strength",
+        "reassurance": "Matching cement type to foundation and RCC loads supports your home safely for decades.",
+        "linkText": "Compare cement by stage",
+        "href": "/cement-for-your-home"
+      }
+    ],
+    "personasTitle": "Who this guide is for",
+    "personas": [
+      {
+        "role": "First-time home builders",
+        "detail": "Planning a G or G+1 family home and wanting clear answers without technical jargon."
+      },
+      {
+        "role": "Families renovating or extending",
+        "detail": "Adding a floor, repairing damp walls, or strengthening an existing structure."
+      },
+      {
+        "role": "Engineers, contractors & masons",
+        "detail": "Advising homeowners on stage-wise cement choice and site curing discipline."
+      },
+      {
+        "role": "Hardware & building-material dealers",
+        "detail": "Helping local customers pick the right bag and store it safely."
+      },
+      {
+        "role": "Architects, designers & supervisors",
+        "detail": "Aligning structural durability with finishing quality on residential sites."
+      }
+    ],
+    "planTitle": "Plan your home stage by stage",
+    "howItWorksTitle": "How it works",
+    "howItWorksSteps": [
+      {
+        "step": "1",
+        "title": "Ask",
+        "detail": "Share your construction stage, city, and question in under two minutes."
+      },
+      {
+        "step": "2",
+        "title": "Talk to an expert",
+        "detail": "Review stage-appropriate cement and site practices with an engineer."
+      },
+      {
+        "step": "3",
+        "title": "Build with confidence",
+        "detail": "Move ahead with your contractor knowing your foundation, slab, and walls are planned right."
+      }
+    ],
+    "finalCtaTitle": "Plan before you pour the slab",
+    "finalCtaBody": "A short conversation before concreting or plastering can save years of repair worries."
+  },
+  "contact": {
+    "title": "UltraTech Cement Expert Consultation",
+    "subtitle": "Preview how to share your home-building stage and engineering questions, or jump directly to UltraTech's official Store Locator and Get In Touch channels.",
+    "beforeTitle": "Before you write to us",
+    "beforeBody": "Looking for quick answers on PPC vs OPC, roof slabs, or site bag checks?",
+    "beforeLink": "Read the 5-question FAQ",
+    "successTitle": "Thank you — your demo consultation request is ready",
+    "successBody": "Because this is a student concept project, nothing was sent to a server or stored.",
+    "nextStepsTitle": "What happens next",
+    "nextSteps": [
+      "1. In a live flow, an engineer reviews your construction stage and city conditions.",
+      "2. You receive guidance in your preferred language (English, Hindi, or Marathi).",
+      "3. You take those specific questions to your site engineer or contractor before pouring."
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions About UltraTech Cement & Home Construction",
+    "subtitle": "20 UltraTech-specific answers across 5 categories—covering OPC vs PPC, structural specifications, site quality checks, storage, and official support.",
+    "bottomTitle": "Still have a question about your site?",
+    "bottomBody": "Use our demo consultation form to frame your stage-specific question, or visit UltraTech's official channels."
+  }
+}
