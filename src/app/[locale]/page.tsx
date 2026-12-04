@@ -339,6 +339,9 @@ export default async function HomePage({
             <div className="max-w-2xl">
               <p className="eyebrow">Stage by stage</p>
               <h2 className="h2 mt-2">One question per stage</h2>
+              <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-brand-black/80">
+                Cement for house construction changes with each stage, so one cement question per stage works better than one answer for the whole house. Foundations sit in soil moisture and need 50 mm of cover over steel (IS 456:2000). RCC columns, beams and roof slabs need a specified grade and 7 days of moist curing with OPC or 10 days with PPC. Plaster and masonry need workable mortar. A G+1 home needs footings sized for both floors from day one. Take each question to your structural engineer.
+              </p>
             </div>
             <Link href="/cement-for-your-home" className="link-u text-sm">
               Full stage guide
@@ -551,6 +554,9 @@ export default async function HomePage({
           <Reveal className="max-w-2xl">
             <p className="eyebrow">Every role on site</p>
             <h2 className="h2 mt-2">{t("personasTitle")}</h2>
+              <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-brand-black/80">
+                This cement guide is written for five groups: first-time builders planning a G or G+1 family home, families renovating or extending (adding a floor, repairing damp walls), engineers, contractors and masons who advise on stage-wise cement choice and curing, building-material dealers who help customers pick and store the right bag, and architects and supervisors who align structural durability with finishing quality. Each group gets plain-language answers backed by IS 269, IS 1489, IS 456:2000 and IS 4082:1996.
+              </p>
           </Reveal>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
             {personas.map((persona, idx) => (
@@ -585,6 +591,9 @@ export default async function HomePage({
             <div>
               <p className="eyebrow">Home building guides</p>
               <h2 className="h2 mt-2">Read before you pour</h2>
+              <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-brand-black/80">
+                The five home building guides cover how to choose cement against your drawings, how OPC and PPC differ under IS 269 and IS 1489, which cement suits foundations and roof slabs, how to check and store bags under IS 4082:1996 (raised 150 to 200 mm, no more than 10 bags high), and a 22-item material checklist. Read guide 01 first, then the one for your current stage.
+              </p>
             </div>
             <Link href="/guides" className="link-u text-sm">
               All 5 guides
@@ -651,6 +660,9 @@ export default async function HomePage({
           <Reveal>
             <p className="eyebrow">Three steps</p>
             <h2 className="h2 mt-2">{t("howItWorksTitle")}</h2>
+              <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-brand-black/80">
+                Using this guide takes three steps: learn which cement fits your current construction stage, plan your material with the checklist and bag estimator (about 0.38 to 0.45 bags per sq ft for a new build), then take your questions to your engineer and dealer before ordering. The guide never shows prices and never replaces an engineer.
+              </p>
           </Reveal>
           <ol className="mt-8 grid gap-4 md:grid-cols-3">
             {howItWorksSteps.map((item, idx) => (
