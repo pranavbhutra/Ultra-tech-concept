@@ -42,8 +42,8 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL(BRAND_CONFIG.siteUrl),
   applicationName: BRAND_CONFIG.siteName,
-  authors: [{ name: BRAND_CONFIG.entityName, url: BRAND_CONFIG.siteUrl }],
-  creator: BRAND_CONFIG.entityName,
+  authors: [{ name: BRAND_CONFIG.bylineName, url: `${BRAND_CONFIG.siteUrl.replace(/\/$/, "")}/about` }],
+  creator: BRAND_CONFIG.bylineName,
   publisher: BRAND_CONFIG.siteName,
   category: "Construction",
   formatDetection: { telephone: false },

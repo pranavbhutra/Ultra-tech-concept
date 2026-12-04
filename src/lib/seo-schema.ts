@@ -42,6 +42,14 @@ export function buildUltraTechBrandEntity() {
 }
 
 /** Organization node for this student project, referenced by @id everywhere. */
+const AUTHOR_NODE = () => ({
+  "@type": "Organization",
+  "@id": ORG_ID(),
+  name: BRAND_CONFIG.bylineName,
+  url: `${baseUrl()}/about`,
+  description: `Credentials: ${BRAND_CONFIG.bylineCredentials}`,
+});
+
 export function buildOrganizationNode() {
   const base = baseUrl();
   return {
@@ -158,7 +166,7 @@ export function buildWebPageSchema(params: {
     inLanguage: "en-IN",
     isPartOf: { "@id": SITE_ID() },
     publisher: { "@id": ORG_ID() },
-    author: { "@id": ORG_ID() },
+    author: AUTHOR_NODE(),
     about: { "@id": ULTRATECH_ID },
     datePublished: BRAND_CONFIG.publishedISO,
     dateModified: BRAND_CONFIG.modifiedISO,
@@ -236,7 +244,7 @@ export function buildArticleSchema(params: {
     dateModified: BRAND_CONFIG.modifiedISO,
     isPartOf: { "@id": SITE_ID() },
     about: { "@id": ULTRATECH_ID },
-    author: { "@id": ORG_ID() },
+    author: AUTHOR_NODE(),
     publisher: { "@id": ORG_ID() },
     citation: ARTICLE_CITATIONS,
     ...(params.keywords ? { keywords: params.keywords.join(", ") } : {}),
@@ -266,7 +274,7 @@ export function buildFaqPageSchema() {
       acceptedAnswer: {
         "@type": "Answer",
         text: faq.answer,
-        author: { "@id": ORG_ID() },
+        author: AUTHOR_NODE(),
       },
     })),
   };
