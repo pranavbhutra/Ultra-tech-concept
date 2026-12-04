@@ -21,6 +21,7 @@ export function Footer() {
     { href: "/contact", label: t("contact") },
     { href: "/about", label: "About us" },
     { href: "/press", label: "Press & media" },
+    { href: "/privacy", label: "Privacy & terms" },
   ];
 
   return (

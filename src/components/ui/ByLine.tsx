@@ -23,6 +23,7 @@ export function ByLine({ tone = "dark" }: { tone?: "dark" | "light" }) {
           {BRAND_CONFIG.bylineName}
         </Link>
       </span>
+      <span>Credentials: {BRAND_CONFIG.bylineCredentials}</span>
       <span>
         Published:{" "}
         <time dateTime={BRAND_CONFIG.publishedISO}>

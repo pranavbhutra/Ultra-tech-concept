@@ -14,7 +14,8 @@ export const BRAND_CONFIG = {
   /** Machine-readable dates used only in JSON-LD (never shown as a byline) */
   /** One muted line ("By the student team · Updated ...") under each page hero. Set false to hide. */
   showByline: true,
-  bylineName: "Pehle Poochho student team",
+  bylineName: "Pehle Poochho Student Team",
+  bylineCredentials: "BBA students, Atlas SkillTech University, Mumbai",
   publishedLabel: "2 December 2026",
   modifiedLabel: "4 December 2026",
   publishedISO: "2026-12-02",
