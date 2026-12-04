@@ -15,6 +15,7 @@ import { SEO_CONTENT } from "@/content/seo";
 import { VERIFIED_ULTRATECH_STATS } from "@/content/verified-stats";
 import { buildPageMetadata } from "@/lib/metadata";
 import {
+  buildArticleSchema,
   buildBreadcrumbSchema,
   buildEstimatorSchema,
   buildWebPageSchema,
@@ -22,6 +23,7 @@ import {
 import { JsonLd } from "@/components/ui/JsonLd";
 import { AnswerPassages } from "@/components/ui/AnswerPassages";
 import { Reveal } from "@/components/ui/Reveal";
+import { ByLine } from "@/components/ui/ByLine";
 import { TrackedCtaLink } from "@/components/ui/TrackedCtaLink";
 import { BuilderChecklist } from "@/components/home/BuilderChecklist";
 import { CementEstimator } from "@/components/home/CementEstimator";
@@ -63,6 +65,33 @@ const STAGES = [
     focus: "Design both floors from day one",
     ask: "Are footings and columns sized for the first floor?",
     href: "/cement-for-your-home#g-plus-1",
+  },
+] as const;
+
+const QUICK_REF = [
+  {
+    stage: "Foundation & plinth",
+    cement: "OPC 43/53 or PPC, as per soil report",
+    rule: "IS 456:2000: 50 mm minimum cover for footings",
+    curing: "7 days (OPC), 10 days (PPC)",
+  },
+  {
+    stage: "Columns, beams & roof slab",
+    cement: "OPC 43/53 (IS 269) or PPC (IS 1489), as per RCC drawings",
+    rule: "Needle vibrator, controlled water-cement ratio",
+    curing: "7 days (OPC), 10 days (PPC); longer in hot, dry weather",
+  },
+  {
+    stage: "Masonry & plastering",
+    cement: "PPC commonly specified for mortar and plaster",
+    rule: "Pre-wet bricks, clean silt-free sand, set mix ratio",
+    curing: "Gentle water curing for the period set on site",
+  },
+  {
+    stage: "Storage on site",
+    cement: "Any bag, dry and sealed until use",
+    rule: "IS 4082:1996: 150 to 200 mm above floor, max 10 bags high",
+    curing: "Not applicable",
   },
 ] as const;
 
@@ -118,6 +147,19 @@ export default async function HomePage({
           path: "/",
         })}
       />
+      <JsonLd
+        data={buildArticleSchema({
+          headline: "Best cement for house construction in India",
+          description: SEO_CONTENT.home.description,
+          anchorPath: "/",
+          keywords: [
+            "best cement for house construction",
+            "best cement for home construction in India",
+            "house construction material checklist",
+            "home construction cost calculator",
+          ],
+        })}
+      />
       <JsonLd data={buildEstimatorSchema()} />
 
       {/* 1. Hero */}
@@ -165,6 +207,7 @@ export default async function HomePage({
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
+            <ByLine />
           </div>
         </div>
 
@@ -218,7 +261,9 @@ export default async function HomePage({
               homes use{" "}
               <strong className="font-extrabold">OPC 43/53</strong> for RCC and{" "}
               <strong className="font-extrabold">PPC</strong> for masonry and
-              plaster.
+              plaster. IS 456:2000 sets minimum moist curing at 7 days for OPC
+              and 10 days for PPC, and IS 4082:1996 limits cement stacks to 10
+              bags high.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
               <Link href="/cement-for-your-home#ppc-vs-opc" className="link-u">
@@ -330,6 +375,32 @@ export default async function HomePage({
               );
             })}
           </div>
+
+          <div className="card mt-8 overflow-x-auto">
+            <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+              <caption className="border-b border-brand-warm-border px-5 py-3 text-left text-sm font-extrabold text-brand-black">
+                Cement quick reference by stage (always confirm with your structural engineer)
+              </caption>
+              <thead>
+                <tr className="bg-brand-off-white text-xs uppercase tracking-[0.12em] text-brand-warm-grey">
+                  <th scope="col" className="px-5 py-3 font-extrabold">Stage</th>
+                  <th scope="col" className="px-5 py-3 font-extrabold">Typically specified</th>
+                  <th scope="col" className="px-5 py-3 font-extrabold">Standard or rule</th>
+                  <th scope="col" className="px-5 py-3 font-extrabold">Minimum moist curing</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-brand-warm-border">
+                {QUICK_REF.map((row) => (
+                  <tr key={row.stage} className="align-top">
+                    <th scope="row" className="px-5 py-3 font-bold text-brand-black">{row.stage}</th>
+                    <td className="px-5 py-3 text-brand-black/85">{row.cement}</td>
+                    <td className="px-5 py-3 text-brand-black/85">{row.rule}</td>
+                    <td className="px-5 py-3 text-brand-black/85">{row.curing}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -392,10 +463,16 @@ export default async function HomePage({
             <h2 className="h2 mt-2">
               House construction material checklist &amp; cement bag estimator
             </h2>
-            <p className="mt-3 text-base text-brand-warm-grey">
-              Looking for a home construction cost calculator? This estimates{" "}
+            <p className="mt-3 text-base leading-relaxed text-brand-warm-grey">
+              Looking for a home construction cost calculator? This tool
+              estimates{" "}
               <strong className="text-brand-black">cement bags only</strong>, not
-              the total cost of building a house.
+              the total cost of building a house. It applies an indicative
+              thumb-rule of 0.38 to 0.45 fifty-kilogram bags per square foot for
+              a new home and multiplies plot area by 1.95 for G+1 or 2.9 for
+              G+2. A 1,000 sq ft plot with G+1 therefore shows roughly 740 to 880
+              bags. Steel, sand, labour and foundation depth are not included, so
+              confirm final quantities with your structural engineer.
             </p>
           </Reveal>
 

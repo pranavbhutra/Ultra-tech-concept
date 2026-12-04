@@ -12,6 +12,11 @@ export const BRAND_CONFIG = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://ultratechconcept.vercel.app",
   lastUpdated: "December 2026",
   /** Machine-readable dates used only in JSON-LD (never shown as a byline) */
+  /** One muted line ("By the student team · Updated ...") under each page hero. Set false to hide. */
+  showByline: true,
+  bylineName: "Pehle Poochho student team",
+  publishedLabel: "2 Dec 2026",
+  modifiedLabel: "4 Dec 2026",
   publishedISO: "2026-12-02",
   modifiedISO: "2026-12-04",
   /** Short entity name used consistently across schema, metadata and llms.txt */

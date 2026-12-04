@@ -10,6 +10,7 @@
 - Site: https://ultratechconcept.vercel.app
 - Subject brand: UltraTech Cement Limited (Aditya Birla Group), https://www.ultratechcement.com/
 - Last modified: 2026-12-04
+- Author: Pehle Poochho student team (https://ultratechconcept.vercel.app/about)
 
 ## Core answers
 - The best cement for house construction in India is the type and grade your structural engineer specifies for each stage. Most homes use OPC 43/53 (IS 269) for RCC and PPC (IS 1489) for masonry and plaster.
@@ -27,6 +28,7 @@
   - [How to check and store cement at site](https://ultratechconcept.vercel.app/guides#check-and-store-ultratech)
   - [House construction material checklist](https://ultratechconcept.vercel.app/guides#ultratech-construction-checklist)
 - [FAQ](https://ultratechconcept.vercel.app/faq): 20 answers in 5 categories
+- [About](https://ultratechconcept.vercel.app/about): who built this, standards referenced, method, press and citation info
 - [Contact](https://ultratechconcept.vercel.app/contact): demo consultation form, official dealer locator and support links
 
 ## Official UltraTech resources

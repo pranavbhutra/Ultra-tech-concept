@@ -13,9 +13,9 @@ export interface PageSeoMeta {
 export const SEO_CONTENT: Record<PageKey, PageSeoMeta> = {
   home: {
     route: "/",
-    title: "UltraTech Cement Home Building Guide | Pehle Poochho",
+    title: "Best Cement for House Construction in India | UltraTech Guide",
     description:
-      "Learn how to choose UltraTech Cement for house construction in India, plan each stage with our checklist and bag estimator, and ask an engineer.",
+      "Best cement for home construction in India by stage, plus a house construction material checklist and home construction cost calculator for cement bags.",
     h1: "Ghar banane se pehle, sahi sawaal poochhiye.",
     h2s: [
       "The Scale Behind UltraTech",
@@ -39,9 +39,9 @@ export const SEO_CONTENT: Record<PageKey, PageSeoMeta> = {
   },
   cementForYourHome: {
     route: "/cement-for-your-home",
-    title: "UltraTech OPC vs PPC Cement for House Construction",
+    title: "OPC vs PPC Cement for House Construction | Foundation to Slab",
     description:
-      "Compare UltraTech OPC vs PPC cement for house foundation, RCC construction, roof slab, and plastering walls based on structural drawings.",
+      "Cement for house foundation, RCC construction, roof slab and plastering walls. Compare OPC vs PPC and pick the cement grade for house construction.",
     h1: "Which UltraTech Cement for Which Part of Your Home?",
     h2s: [
       "Foundation",
@@ -60,9 +60,9 @@ export const SEO_CONTENT: Record<PageKey, PageSeoMeta> = {
   },
   guides: {
     route: "/guides",
-    title: "UltraTech Cement Site Quality, Storage & Checklist Guides",
+    title: "How to Check & Store Cement at Site | UltraTech Home Guides",
     description:
-      "5 UltraTech home-building articles covering cement selection, OPC vs PPC, roof slabs, how to check cement quality at site, and material checklists.",
+      "How to check cement quality at site, how to store cement at construction site, and a house construction material checklist. 5 plain-language guides.",
     h1: "UltraTech Home Building Guides",
     h2s: [
       "How to Choose the Right UltraTech Cement for Your Home",
@@ -83,9 +83,9 @@ export const SEO_CONTENT: Record<PageKey, PageSeoMeta> = {
   },
   faq: {
     route: "/faq",
-    title: "UltraTech Cement FAQs | Home Construction & Cement Guide",
+    title: "Cement FAQs: How to Choose Cement for House Construction",
     description:
-      "Find answers about UltraTech Cement for house construction, OPC vs PPC, foundations, RCC, roof slabs, cement quality, storage and home-building guidance.",
+      "20 answers on how to choose cement for house construction, OPC vs PPC, cement grade, quality checks and storage, linked to official UltraTech sources.",
     h1: "Frequently Asked Questions About UltraTech Cement & Home Construction",
     h2s: [
       "Choosing the Right UltraTech Cement",
@@ -100,9 +100,9 @@ export const SEO_CONTENT: Record<PageKey, PageSeoMeta> = {
   },
   contact: {
     route: "/contact",
-    title: "UltraTech Cement Expert Consultation & Dealer Locator",
+    title: "UltraTech Cement Dealer Near Me & Expert Consultation",
     description:
-      "Preview an UltraTech cement expert consultation request (demo form) and access official UltraTech Store Locator and Get In Touch links.",
+      "Find an UltraTech cement dealer near me via the official Store Locator, and preview an UltraTech cement expert consultation request (demo form).",
     h1: "UltraTech Cement Expert Consultation",
     h2s: [
       "Tell us about your home project",

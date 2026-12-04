@@ -1,4 +1,5 @@
 import { ArrowUpRight, BookOpenCheck } from "lucide-react";
+import { Link } from "@/i18n/routing";
 import { BRAND_CONFIG } from "@/config/brand";
 import { SOURCE_REGISTER, type SourceCitation } from "@/content/eeat";
 
@@ -65,7 +66,10 @@ export function AboutProject() {
         <strong className="text-brand-black">Independent student project.</strong>{" "}
         {BRAND_CONFIG.footerDisclaimer} Information is educational and compiled
         from official UltraTech Cement pages and Indian Standards. Always confirm
-        cement grade, mix and curing with your structural engineer.
+        cement grade, mix and curing with your structural engineer.{" "}
+        <Link href="/about" className="link-u">
+          About us
+        </Link>
       </p>
     </section>
   );

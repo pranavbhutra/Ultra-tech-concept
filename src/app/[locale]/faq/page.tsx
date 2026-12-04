@@ -117,7 +117,7 @@ export default async function FaqPage({
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                   <Link
-                    href="/contact#about"
+                    href="/about"
                     className="inline-flex items-center justify-between rounded-xl border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
                   >
                     <span>About this project</span>

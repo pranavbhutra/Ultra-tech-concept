@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { BRAND_CONFIG } from "@/config/brand";
 
-const LAST_MODIFIED = new Date("2026-12-02");
+const LAST_MODIFIED = new Date("2026-12-04");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = BRAND_CONFIG.siteUrl.replace(/\/$/, "");
@@ -38,6 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: LAST_MODIFIED,
       changeFrequency: "monthly",
       priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/about`,
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "monthly",
+      priority: 0.6,
     },
     {
       url: `${baseUrl}/guides`,

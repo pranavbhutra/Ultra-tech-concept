@@ -23,6 +23,13 @@ export function buildUltraTechBrandEntity() {
     alternateName: "UltraTech Cement",
     url: OFFICIAL_ULTRATECH_LINKS.home,
     slogan: "The Engineer's Choice",
+    logo: {
+      "@type": "ImageObject",
+      url: `${baseUrl()}/images/ultratech-official-logo.png`,
+      width: 1200,
+      height: 662,
+    },
+    image: `${baseUrl()}/images/ultratech-official-logo.png`,
     parentOrganization: {
       "@type": "Organization",
       name: "Aditya Birla Group",
@@ -50,6 +57,9 @@ export function buildOrganizationNode() {
     logo: {
       "@type": "ImageObject",
       url: `${base}/icon.svg`,
+      contentUrl: `${base}/icon.svg`,
+      width: 512,
+      height: 512,
       caption: BRAND_CONFIG.siteName,
     },
     image: `${base}/images/hero-architecture.jpg`,

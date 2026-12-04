@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { ByLine } from "@/components/ui/ByLine";
 
 export function PageHero({
   eyebrow,
@@ -42,6 +43,7 @@ export function PageHero({
           </p>
         )}
         {children && <div className="mt-7">{children}</div>}
+        <ByLine />
       </div>
     </section>
   );

@@ -54,6 +54,10 @@ export function buildPageMetadata(
   return {
     title: seo.title,
     description: seo.description,
+    other: {
+      "article:published_time": BRAND_CONFIG.publishedISO,
+      "article:modified_time": BRAND_CONFIG.modifiedISO,
+    },
     alternates: {
       canonical: canonicalPath,
       languages,

@@ -19,7 +19,8 @@ export function Footer() {
     { href: "/guides", label: t("guides") },
     { href: "/faq", label: t("faq") },
     { href: "/contact", label: t("contact") },
-    { href: "/contact#about", label: "About this project" },
+    { href: "/about", label: "About us" },
+    { href: "/about#press", label: "Press & media" },
   ];
 
   return (
