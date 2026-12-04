@@ -317,11 +317,17 @@ export default async function HomePage({
         </div>
 
         <div className="mx-auto mt-10 max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="rounded-2xl border border-brand-warm-border bg-brand-concrete-grey/50 px-5 py-3 text-xs text-brand-black/75 sm:text-sm">
-            <strong className="text-brand-black">
-              Independent student concept.
-            </strong>{" "}
-            {BRAND_CONFIG.footerDisclaimer}
+          <p className="rounded-2xl border border-brand-warm-border bg-brand-concrete-grey/50 px-5 py-3 text-xs leading-relaxed text-brand-black/75 sm:text-sm">
+            <strong className="text-brand-black">Credentials:</strong>{" "}
+            university business students, not engineers. We compiled this guide
+            from UltraTech Cement&rsquo;s official pages and the Indian Standards
+            named in each answer, and we built the bag estimator from the
+            thumb-rules shown in the planner below.{" "}
+            <strong className="text-brand-black">Independent student concept.</strong>{" "}
+            {BRAND_CONFIG.footerDisclaimer}{" "}
+            <Link href="/about" className="link-u">
+              About us
+            </Link>
           </p>
         </div>
       </section>

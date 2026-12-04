@@ -76,6 +76,12 @@ export function buildOrganizationNode() {
       "Cement storage and site quality checks",
       "Home construction planning",
     ],
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Mumbai",
+      addressRegion: "Maharashtra",
+      addressCountry: "IN",
+    },
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer support",

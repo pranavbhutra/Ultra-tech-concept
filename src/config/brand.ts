@@ -15,8 +15,8 @@ export const BRAND_CONFIG = {
   /** One muted line ("By the student team · Updated ...") under each page hero. Set false to hide. */
   showByline: true,
   bylineName: "Pehle Poochho student team",
-  publishedLabel: "2 Dec 2026",
-  modifiedLabel: "4 Dec 2026",
+  publishedLabel: "2 December 2026",
+  modifiedLabel: "4 December 2026",
   publishedISO: "2026-12-02",
   modifiedISO: "2026-12-04",
   /** Short entity name used consistently across schema, metadata and llms.txt */
@@ -32,7 +32,7 @@ export const BRAND_CONFIG = {
    * footer automatically. Leave empty until real profiles exist — never put
    * UltraTech's own accounts here.
    */
-  projectProfiles: [] as readonly string[],
+  projectProfiles: ["https://github.com/pranavbhutra"] as readonly string[],
   footerDisclaimer:
     "Student project. Not affiliated with or endorsed by UltraTech Cement.",
   footerPrivacyNote:

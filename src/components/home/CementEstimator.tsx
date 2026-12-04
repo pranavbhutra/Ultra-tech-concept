@@ -79,8 +79,11 @@ export function CementEstimator() {
             Cement Bag Estimator
           </h3>
           <p className="mt-1 text-sm text-brand-warm-grey">
-            Use this cement bag estimator to get an indicative quantity for your
-            home construction project. Never displays pricing.
+            The Cement Bag Estimator gives an indicative count of 50 kg cement
+            bags for a home construction project, based on built-up area, number
+            of floors (G, G+1 or G+2) and type of work (new build, extension or
+            renovation). It never shows pricing, and results are planning ranges,
+            not engineering calculations.
           </p>
         </div>
 

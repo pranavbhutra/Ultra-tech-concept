@@ -152,9 +152,11 @@ export function BuilderChecklist() {
             Home Builder Checklist
           </h3>
           <p className="mt-1 text-sm text-brand-warm-grey">
-            Use this interactive house construction material checklist to review
-            questions for your engineer before each stage. Saved locally in your
-            browser.
+            This interactive house construction material checklist has 22 items
+            across 7 stages, from soil test and drawings to roof slab curing and
+            plastering. Each item is a question for your structural engineer.
+            Progress is saved only in your own browser and is never sent to a
+            server.
           </p>
         </div>
         <div className="text-right">
