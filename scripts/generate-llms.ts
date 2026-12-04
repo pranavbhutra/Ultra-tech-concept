@@ -1,8 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { BRAND_CONFIG } from "../src/config/brand";
-import { EDITORIAL_POLICY, SOURCE_REGISTER } from "../src/content/eeat";
+import { SOURCE_REGISTER } from "../src/content/eeat";
+import { PASSAGES } from "../src/content/passages";
 import { FAQ_CATEGORIES, FAQS } from "../src/content/faqs";
+import { BEFORE_YOU_BUILD_QA } from "../src/content/before-you-build";
 import { FINALIZED_KEYWORDS } from "../src/content/keywords";
 import {
   OFFICIAL_ULTRATECH_LINKS,
@@ -23,7 +25,8 @@ const lines: string[] = [
   "This website is an independent, unofficial digital marketing and home-building education concept built around UltraTech Cement. It helps first-time Indian home builders and renovating families understand cement selection by construction stage, site quality and storage checks, indicative material planning, and how to prepare informed questions for a structural engineer.",
   "",
   "## 2. Project and Brand Identity",
-  "- **Student Project Entity:** UltraTech Cement — Concept Guide (independent educational student project; collects zero personal data).",
+  `- **Project Name:** ${BRAND_CONFIG.siteName}, also written ${BRAND_CONFIG.entityName} (independent educational student project; collects zero personal data).`,
+  `- **Also Known As:** ${BRAND_CONFIG.entityAlternateNames.join("; ")}.`,
   "- **Referenced Corporate Brand:** UltraTech Cement Limited (\"The Engineer's Choice\"), a flagship cement business of the Aditya Birla Group.",
   `- **Official Corporate Website:** ${OFFICIAL_ULTRATECH_LINKS.home}`,
   "- **Relationship:** This project is not affiliated with, endorsed by, or operated by UltraTech Cement Limited.",
@@ -34,7 +37,7 @@ const lines: string[] = [
   "## 4. Homepage Knowledge",
   `- **URL:** ${baseUrl}/ (localized at ${baseUrl}/hi and ${baseUrl}/mr)`,
   "- **Primary Message:** \"Ghar banane se pehle, sahi sawaal poochhiye.\" Ask informed questions, verify structural drawings, and plan every stage before pouring.",
-  "- **Main Sections:** Cinematic campaign hero, Engineering Authority manifesto, Verified \"The Scale Behind UltraTech\" metrics, Three Homeowner Concerns (cracks, dampness/leakage, structural longevity), Audience Mosaic, Interactive `#plan` Planning Suite (Checklist + Estimator), 5-Article Guides Preview, 3-Step Journey, and Closing CTA.",
+  "- **Main Sections:** Hero, quick answer with verified UltraTech scale figures, four stage cards (foundation, RCC and roof slab, masonry and plaster, G+1), three homeowner concerns, interactive `#plan` planning tools (checklist and cement bag estimator), straight answers, guides preview, 3-step flow and closing CTA.",
   `- **Supporting Pages:** ${baseUrl}/cement-for-your-home | ${baseUrl}/guides | ${baseUrl}/faq | ${baseUrl}/contact`,
   "",
   "## 5. Cement Information",
@@ -63,7 +66,7 @@ const lines: string[] = [
   `### Guide 4: How to Check and Store UltraTech Cement at Your Construction Site`,
   `- **URL:** ${baseUrl}/guides#check-and-store-ultratech`,
   "- **Primary Keyword:** how to check cement quality at site",
-  "- **Summary:** Details inspecting UltraTech packaging, batch dates, authorised dealer sourcing, elevated dry storage (6–8 inches off ground, max 14–15 bags high, FIFO), and handling damaged bags.",
+  "- **Summary:** Details inspecting UltraTech packaging, batch dates, authorised dealer sourcing, elevated dry storage on wooden pallets per manufacturer guidance, FIFO rotation, and handling damaged bags.",
   "",
   `### Guide 5: The UltraTech Home Construction Checklist: From Planning to Roof`,
   `- **URL:** ${baseUrl}/guides#ultratech-construction-checklist`,
@@ -92,6 +95,22 @@ for (const cat of FAQ_CATEGORIES) {
   }
 }
 
+lines.push("## 7a. Straight Answers (self-contained answer passages)");
+for (const p of Object.values(PASSAGES)) {
+  lines.push(`### ${p.question}`);
+  lines.push(p.answer);
+  lines.push(`- Source: ${p.sourceLabel} (${p.sourceUrl.startsWith("/") ? baseUrl + p.sourceUrl : p.sourceUrl})`);
+  lines.push("");
+}
+
+lines.push("## 7b. Before You Build: 10 Questions Worth Asking");
+for (const item of BEFORE_YOU_BUILD_QA) {
+  lines.push(`### ${item.num}. ${item.question}`);
+  lines.push(item.answer);
+  lines.push(`- Related guide: ${baseUrl}${item.linkHref}`);
+  lines.push("");
+}
+
 lines.push("## 8. Tools and Interactive Features");
 lines.push(
   `- **Home Builder Checklist (${baseUrl}/#plan):** Interactive 7-stage (22-item) readiness checklist saved exclusively in the user's browser \`localStorage\`. Nothing leaves the device.`
@@ -114,7 +133,7 @@ for (const s of VERIFIED_ULTRATECH_STATS) {
   );
 }
 lines.push(
-  "- **Storage & Shelf-Life Guidance:** Official UltraTech guidance recommends using cement within 3 months (90 days) of manufacture, storing on raised wooden platforms 6–8 inches (150 mm) above ground, away from exterior walls, stacked max 14–15 bags high."
+  "- **Storage Guidance:** IS 4082:1996 recommends stacking cement on raised wooden platforms about 150–200 mm above the floor, away from external walls, no more than 10 bags high, covered in wet weather and used first-in, first-out."
 );
 lines.push("");
 
@@ -148,14 +167,12 @@ lines.push(
 lines.push("- Verify current product specifications and consultation availability on ultratechcement.com.");
 lines.push("");
 
-lines.push("## 13. Editorial Policy, Content Ownership & Source References");
-lines.push(`- **Content Owner:** ${EDITORIAL_POLICY.contentOwner}`);
-lines.push(`- **Review Status:** ${EDITORIAL_POLICY.reviewRecord.status}`);
-lines.push(`- **Published / Last Updated:** ${EDITORIAL_POLICY.lastUpdatedDate}`);
+lines.push("## 13. Source References");
+lines.push(`- **Published:** ${BRAND_CONFIG.publishedISO} — **Last modified:** ${BRAND_CONFIG.modifiedISO}`);
 for (const src of SOURCE_REGISTER) {
   lines.push(`- **${src.title}** (${src.url}) — ${src.supports} Accessed ${src.accessedDate}.`);
 }
 
 const outPath = path.join(process.cwd(), "public", "llms-full.txt");
 fs.writeFileSync(outPath, lines.join("\n"), "utf8");
-console.log(`Generated ${outPath} with ${FAQS.length} FAQs and 13 sections.`);
+console.log(`Generated ${outPath} with ${FAQS.length} FAQs and ${Object.keys(PASSAGES).length} answer passages.`);

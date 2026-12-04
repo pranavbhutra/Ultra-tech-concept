@@ -1,14 +1,19 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowUpRight } from "lucide-react";
-import { BRAND_CONFIG } from "@/config/brand";
+import { Link } from "@/i18n/routing";
 import { SEO_CONTENT } from "@/content/seo";
 import { OFFICIAL_ULTRATECH_LINKS } from "@/content/verified-stats";
 import { buildPageMetadata } from "@/lib/metadata";
-import { buildBreadcrumbSchema, buildFaqPageSchema } from "@/lib/seo-schema";
+import {
+  buildBreadcrumbSchema,
+  buildFaqPageSchema,
+  buildWebPageSchema,
+} from "@/lib/seo-schema";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { PageHero } from "@/components/ui/PageHero";
 import { TrackedCtaLink } from "@/components/ui/TrackedCtaLink";
+import { SourcesAndReferences } from "@/components/ui/EditorialTrust";
 import { FaqAccordion } from "@/components/faq/FaqAccordion";
-import { FaqSourceRegister } from "@/components/ui/EditorialTrust";
 
 export async function generateMetadata({
   params,
@@ -29,10 +34,19 @@ export default async function FaqPage({
 
   const t = await getTranslations("faq");
   const tCommon = await getTranslations("common");
+  const seo = SEO_CONTENT.faq;
 
   return (
     <>
       <JsonLd data={buildFaqPageSchema()} />
+      <JsonLd
+        data={buildWebPageSchema({
+          name: seo.title,
+          description: seo.description,
+          path: "/faq",
+          type: "FAQPage",
+        })}
+      />
       <JsonLd
         data={buildBreadcrumbSchema([
           { name: "Home", path: "/" },
@@ -40,45 +54,26 @@ export default async function FaqPage({
         ])}
       />
 
-      {/* Editorial Dark Header */}
-      <section className="bg-brand-black text-brand-off-white">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="bg-brand-yellow px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-black">
-              {BRAND_CONFIG.campaignLine}
-            </span>
-            <span className="text-xs font-medium text-white/65">
-              {tCommon("lastUpdated")}
-            </span>
-          </div>
-          <h1 className="mt-5 max-w-4xl text-3xl font-extrabold leading-[1.08] tracking-tight text-brand-off-white sm:text-5xl">
-            {t("title")}
-          </h1>
-          <p className="mt-4 max-w-2xl text-lg text-white/85">
-            {t("subtitle")}
-          </p>
-          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/65">
-            {SEO_CONTENT.faq.directAnswer}
-          </p>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="20 answers · 5 topics"
+        title={t("title")}
+        intro={<span data-speakable>{t("subtitle")}</span>}
+      />
 
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <FaqAccordion />
-            <FaqSourceRegister />
+            <SourcesAndReferences />
           </div>
 
           <aside
             aria-labelledby="faq-bottom-cta"
-            className="space-y-6 lg:col-span-4"
+            className="lg:col-span-4"
           >
-            <div className="sticky top-24 space-y-6">
-              <div className="bg-brand-black p-7 text-brand-off-white sm:p-8">
-                <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-yellow">
-                  Ask Before You Pour
-                </p>
+            <div className="sticky top-24 space-y-5">
+              <div className="rounded-2xl bg-brand-black p-7 text-brand-off-white">
+                <p className="eyebrow-light">Ask before you pour</p>
                 <h2
                   id="faq-bottom-cta"
                   className="mt-3 text-2xl font-extrabold tracking-tight text-brand-off-white"
@@ -100,16 +95,14 @@ export default async function FaqPage({
                 </div>
               </div>
 
-              <div className="border border-brand-warm-border bg-brand-surface p-6">
-                <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey">
-                  Official UltraTech Resources
-                </p>
+              <div className="card p-5">
+                <p className="eyebrow">Official UltraTech resources</p>
                 <div className="mt-4 flex flex-col gap-2.5">
                   <a
                     href={OFFICIAL_ULTRATECH_LINKS.storeLocator}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-between border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
+                    className="inline-flex items-center justify-between rounded-xl border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
                   >
                     <span>Official Store Locator</span>
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -118,11 +111,18 @@ export default async function FaqPage({
                     href={OFFICIAL_ULTRATECH_LINKS.getInTouch}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-between border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
+                    className="inline-flex items-center justify-between rounded-xl border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
                   >
                     <span>Official Get In Touch</span>
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
+                  <Link
+                    href="/contact#about"
+                    className="inline-flex items-center justify-between rounded-xl border border-brand-warm-border bg-brand-off-white px-4 py-3 text-sm font-bold text-brand-black transition-colors hover:border-brand-black"
+                  >
+                    <span>About this project</span>
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
                 </div>
               </div>
             </div>

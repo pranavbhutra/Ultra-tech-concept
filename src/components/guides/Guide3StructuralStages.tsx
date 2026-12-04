@@ -1,10 +1,49 @@
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { BRAND_CONFIG } from "@/config/brand";
 import { buildArticleSchema } from "@/lib/seo-schema";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { ArticleMetaBar } from "@/components/ui/EditorialTrust";
 import { TrackedCtaLink } from "@/components/ui/TrackedCtaLink";
+import { Link } from "@/i18n/routing";
+import { GuideShell } from "./GuideShell";
+
+const STRUCTURAL_ELEMENTS = [
+  {
+    name: "Foundations",
+    role: "Carry the whole house into damp soil.",
+    askEngineer: "Which cement, grade and cover suit our soil report?",
+    avoid: "Skipping curing or cover in damp soil.",
+  },
+  {
+    name: "Columns",
+    role: "Vertical RCC members carrying load to footings.",
+    askEngineer: "What mix ratio and de-shuttering schedule apply?",
+    avoid: "Poor compaction around dense steel.",
+  },
+  {
+    name: "Beams",
+    role: "Horizontal RCC spans supporting slabs and walls.",
+    askEngineer: "Confirm grade, bar lapping and prop duration.",
+    avoid: "Adding water to ease pouring around stirrups.",
+  },
+  {
+    name: "RCC construction",
+    role: "Steel resists tension, concrete resists compression.",
+    askEngineer: "Is OPC 43/53 or PPC specified in the RCC drawings?",
+    avoid: "Switching cement types without approval.",
+  },
+  {
+    name: "Roof slabs",
+    role: "Exposed to sun and monsoon across the full span.",
+    askEngineer: "Confirm cement, vibration plan and ponding days.",
+    avoid: "Rushing formwork removal or stopping curing early.",
+  },
+  {
+    name: "Plastering walls",
+    role: "Protective mortar layer that blocks dampness.",
+    askEngineer: "Confirm mortar ratio and whether PPC is specified.",
+    avoid: "Plastering dry bricks or silty sand.",
+  },
+] as const;
 
 export function Guide3StructuralStages() {
   const articleSchema = buildArticleSchema({
@@ -13,97 +52,64 @@ export function Guide3StructuralStages() {
     description:
       "Understand how foundation drawings, RCC specifications, mix design, and curing govern UltraTech cement selection for columns, beams, and roof slabs.",
     anchorPath: "/guides#ultratech-structural-stages",
+    imagePath: "/images/concern-slab-curing.jpg",
+    keywords: [
+      "cement for roof slab",
+      "cement for RCC construction",
+      "cement for house foundation",
+    ],
   });
 
   return (
-    <article
-      id="ultratech-structural-stages"
-      className="scroll-mt-24 border-b border-brand-warm-border py-12"
-    >
+    <>
       <JsonLd data={articleSchema} />
-
-      <div className="grid items-center gap-8 border-b border-brand-warm-border pb-8 lg:grid-cols-12">
-        <div className="lg:col-span-7">
-          <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey">
-            Article 03 · Cement for Roof Slab &amp; RCC Construction
-          </p>
-          <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-brand-black sm:text-4xl">
-            Which UltraTech Cement for Foundations, Columns, Beams and Roof
-            Slabs?
-          </h2>
-          <p className="mt-3 text-base leading-relaxed text-brand-warm-grey">
-            Structural elements cannot be chosen by guesswork. Cement for roof
-            slab, foundation, and RCC construction must always match your
-            engineer&rsquo;s mix design and site curing plan.
-          </p>
-          <ArticleMetaBar sourceLabel="ultratechcement.com structural & curing guidance" />
+      <GuideShell
+        id="ultratech-structural-stages"
+        num="03"
+        kicker="Cement for roof slab & RCC construction"
+        title="Which UltraTech Cement for Foundations, Columns, Beams and Roof Slabs?"
+        intro="Cement for roof slab, foundation and RCC construction must match your engineer's mix design and curing plan, never guesswork."
+        image="/images/concern-slab-curing.jpg"
+        imageAlt="Residential RCC roof slab under water ponding curing"
+      >
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {STRUCTURAL_ELEMENTS.map((el) => (
+            <section key={el.name} className="card flex flex-col p-5">
+              <h3 className="text-lg font-extrabold text-brand-black">
+                {el.name}
+              </h3>
+              <p className="mt-1 text-sm text-brand-warm-grey">{el.role}</p>
+              <dl className="mt-4 space-y-2 border-t border-brand-warm-border pt-3 text-sm">
+                <div>
+                  <dt className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-brand-warm-grey">
+                    Ask your engineer
+                  </dt>
+                  <dd className="text-brand-black/85">{el.askEngineer}</dd>
+                </div>
+                <div>
+                  <dt className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-brand-warm-grey">
+                    Avoid
+                  </dt>
+                  <dd className="text-brand-black/85">{el.avoid}</dd>
+                </div>
+              </dl>
+            </section>
+          ))}
         </div>
-        <div className="relative aspect-[16/10] overflow-hidden border border-brand-warm-border lg:col-span-5">
-          <Image
-            src="/images/concern-slab-curing.jpg"
-            alt="Residential RCC roof slab under water ponding curing"
-            fill
-            sizes="(max-width: 1024px) 100vw, 40vw"
-            className="object-cover"
-          />
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-brand-concrete-grey/60 p-5">
+          <p className="text-sm text-brand-black/85">
+            Preparing to pour?{" "}
+            <Link href="/faq" className="link-u">
+              Read structural FAQs
+            </Link>
+          </p>
+          <TrackedCtaLink href="/contact" location="blog_3_structural_stages">
+            <span>{BRAND_CONFIG.requestConsultationCta}</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </TrackedCtaLink>
         </div>
-      </div>
-
-      <div className="mt-8 grid gap-6 sm:grid-cols-2">
-        <section className="border border-brand-warm-border bg-brand-surface p-6">
-          <h3 className="text-lg font-extrabold text-brand-black">
-            Foundation drawings &amp; soil exposure
-          </h3>
-          <p className="mt-2 text-sm leading-relaxed text-brand-black/85">
-            Foundations sit in direct contact with soil moisture. Confirm
-            concrete grade, reinforcement cover blocks, and approved UltraTech
-            cement type with your structural engineer before excavation.
-          </p>
-        </section>
-
-        <section className="border border-brand-warm-border bg-brand-surface p-6">
-          <h3 className="text-lg font-extrabold text-brand-black">
-            Columns, beams &amp; roof slab requirements
-          </h3>
-          <p className="mt-2 text-sm leading-relaxed text-brand-black/85">
-            RCC framing carries bending and compression loads. Whether your
-            engineer specifies UltraTech OPC or PPC depends on shuttering
-            timelines, weather, and structural design—never prescribe a grade
-            independently.
-          </p>
-        </section>
-
-        <section className="border border-brand-warm-border bg-brand-surface p-6">
-          <h3 className="text-lg font-extrabold text-brand-black">
-            Mix design &amp; workmanship
-          </h3>
-          <p className="mt-2 text-sm leading-relaxed text-brand-black/85">
-            Even the right cement underperforms if excess water is added on site
-            or if mechanical vibration is skipped during slab and column pours.
-          </p>
-        </section>
-
-        <section className="border border-brand-warm-border bg-brand-surface p-6">
-          <h3 className="text-lg font-extrabold text-brand-black">
-            Curing &amp; site discipline
-          </h3>
-          <p className="mt-2 text-sm leading-relaxed text-brand-black/85">
-            Start water ponding on roof slabs promptly after initial set and
-            maintain wet curing for the full duration specified by your
-            engineer.
-          </p>
-        </section>
-      </div>
-
-      <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border border-brand-warm-border bg-brand-concrete-grey/50 p-6">
-        <p className="text-base font-extrabold text-brand-black">
-          Preparing for foundation or roof slab concreting?
-        </p>
-        <TrackedCtaLink href="/contact" location="blog_3_structural_stages">
-          <span>{BRAND_CONFIG.requestConsultationCta}</span>
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-        </TrackedCtaLink>
-      </div>
-    </article>
+      </GuideShell>
+    </>
   );
 }

@@ -79,8 +79,8 @@ export function CementEstimator() {
             Cement Bag Estimator
           </h3>
           <p className="mt-1 text-sm text-brand-warm-grey">
-            Use before a home construction cost calculator to estimate bag
-            range. Never displays pricing.
+            Use this cement bag estimator to get an indicative quantity for your
+            home construction project. Never displays pricing.
           </p>
         </div>
 
@@ -216,13 +216,13 @@ export function CementEstimator() {
         </p>
         <p className="mt-2 text-3xl font-extrabold tracking-tight tabular-nums text-brand-off-white sm:text-4xl">
           {result.minBags} – {result.maxBags}{" "}
-          <span className="text-base font-semibold text-white/70">bags</span>
+          <span className="text-base font-semibold text-white/75">bags</span>
         </p>
-        <p className="mt-1.5 text-xs text-white/70">
+        <p className="mt-1.5 text-xs text-white/80">
           Approx. {result.totalAreaSqFt.toLocaleString("en-IN")} sq ft total
           built-up area.
         </p>
-        <p className="mt-3 border-t border-white/15 pt-3 text-xs font-semibold text-brand-yellow/95">
+        <p className="mt-3 border-t border-white/15 pt-3 text-xs font-semibold text-brand-yellow">
           {result.disclaimer}
         </p>
       </div>

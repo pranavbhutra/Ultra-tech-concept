@@ -9,8 +9,8 @@
     "closeMenu": "Close navigation menu"
   },
   "common": {
-    "ctaPrimary": "Get Expert Consultation",
-    "ctaRequest": "Request Free Expert Consultation",
+    "ctaPrimary": "Consultation Demo",
+    "ctaRequest": "Preview Consultation Request Concept",
     "lastUpdated": "Last updated: December 2026",
     "consentMessage": "We use basic analytics cookies to measure site usage (consent required before loading GTM). Your checklist stays in your browser.",
     "consentAccept": "Accept Analytics",
@@ -18,9 +18,9 @@
   },
   "home": {
     "heroTitle": "Ghar banane se pehle, sahi sawaal poochhiye.",
-    "heroSubtitle": "Aapka ghar ek baar banta hai. Understand which cement fits each stage, check your site readiness, and talk to an engineer before you pour.",
+    "heroSubtitle": "Aapka ghar ek baar banta hai. Know which cement fits each stage, check your site, and ask an engineer before you pour.",
     "heroSecondary": "Explore the home building guides",
-    "engineerStripTitle": "Backed by UltraTech engineering guidance",
+    "engineerStripTitle": "UltraTech Product Information & Home-Building Guidance",
     "engineerStripItems": [
       {
         "label": "The Engineer's Choice",
@@ -39,7 +39,7 @@
     "worries": [
       {
         "title": "Preventing cracks before they start",
-        "reassurance": "Right cement selection, proper water-cement ratio, and 7–14 days of curing keep walls and slabs sound.",
+        "reassurance": "Right cement selection, proper water-cement ratio, and engineer-specified curing duration keep walls and slabs sound.",
         "linkText": "Read crack prevention guide",
         "href": "/guides#avoid-cracks"
       },
@@ -85,17 +85,17 @@
       {
         "step": "1",
         "title": "Ask",
-        "detail": "Share your construction stage, city, and question in under two minutes."
+        "detail": "Organise your construction stage, city, and technical questions in our student demo."
       },
       {
         "step": "2",
-        "title": "Talk to an expert",
-        "detail": "Review stage-appropriate cement and site practices with an engineer."
+        "title": "Check official channels",
+        "detail": "Visit UltraTech's official Store Locator and Get In Touch pages for genuine product support."
       },
       {
         "step": "3",
         "title": "Build with confidence",
-        "detail": "Move ahead with your contractor knowing your foundation, slab, and walls are planned right."
+        "detail": "Confirm stage-specific cement and curing practices with your structural engineer before pouring."
       }
     ],
     "finalCtaTitle": "Plan before you pour the slab",
@@ -103,22 +103,22 @@
   },
   "contact": {
     "title": "UltraTech Cement Expert Consultation",
-    "subtitle": "Preview how to share your home-building stage and engineering questions, or jump directly to UltraTech's official Store Locator and Get In Touch channels.",
+    "subtitle": "Preview how a stage-specific question looks, or go straight to UltraTech's official Store Locator and Get In Touch.",
     "beforeTitle": "Before you write to us",
     "beforeBody": "Looking for quick answers on PPC vs OPC, roof slabs, or site bag checks?",
-    "beforeLink": "Read the 5-question FAQ",
-    "successTitle": "Thank you — your demo consultation request is ready",
-    "successBody": "Because this is a student concept project, nothing was sent to a server or stored.",
-    "nextStepsTitle": "What happens next",
+    "beforeLink": "Explore all 20 FAQs",
+    "successTitle": "Thank you — your demo consultation summary is ready",
+    "successBody": "Because this is an independent student concept project, no form data was sent to a server or stored, and no live consultation booking was created.",
+    "nextStepsTitle": "How to get official support",
     "nextSteps": [
-      "1. In a live flow, an engineer reviews your construction stage and city conditions.",
-      "2. You receive guidance in your preferred language (English, Hindi, or Marathi).",
-      "3. You take those specific questions to your site engineer or contractor before pouring."
+      "1. Use the official UltraTech Store Locator to find authorised dealers near your construction site.",
+      "2. Use UltraTech's official Get In Touch page for genuine product or service enquiries.",
+      "3. Discuss stage-specific cement and concrete specifications directly with your structural engineer before pouring."
     ]
   },
   "faq": {
     "title": "Frequently Asked Questions About UltraTech Cement & Home Construction",
-    "subtitle": "20 UltraTech-specific answers across 5 categories—covering OPC vs PPC, structural specifications, site quality checks, storage, and official support.",
+    "subtitle": "20 answers across 5 topics: OPC vs PPC, specifications, site checks, storage and official support.",
     "bottomTitle": "Still have a question about your site?",
     "bottomBody": "Use our demo consultation form to frame your stage-specific question, or visit UltraTech's official channels."
   }

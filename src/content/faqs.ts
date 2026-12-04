@@ -185,7 +185,7 @@ export const FAQS: FaqItem[] = [
     categoryId: "quality-authenticity-storage",
     question: "How should I store UltraTech cement at my construction site?",
     answer:
-      "Cement absorbs atmospheric moisture quickly, so dry storage is essential. Following official UltraTech site-storage guidance, keep bags inside a covered, dry shed on raised wooden planks or pallets about 6 to 8 inches (150 mm) above the floor, away from exterior walls. Avoid stacking more than 14 to 15 bags high, cover stacks with waterproof tarpaulin in damp weather, and use older stock first.",
+      "Cement absorbs atmospheric moisture quickly, so dry storage is essential. Following manufacturer site-storage guidance, keep UltraTech bags inside a covered, dry shed on raised wooden planks or pallets well above the floor and away from exterior walls. Limit stack height per manufacturer guidance, cover stacks with waterproof tarpaulin in damp weather, and use older stock first.",
     linkText: "See full storage checklist",
     linkHref: "/guides#check-and-store-ultratech",
   },
@@ -195,7 +195,7 @@ export const FAQS: FaqItem[] = [
     question:
       "How long can UltraTech cement be stored before it loses its quality?",
     answer:
-      "There is no universal guaranteed shelf life because cement condition depends on packaging integrity, humidity, and storage discipline. Official UltraTech guidance recommends using cement within 3 months (90 days) of its manufacturing date for optimum performance, as strength gradually declines with moisture exposure. If bags are stored beyond 3 months or show hard lumps, have a qualified engineer evaluate or test them before structural use.",
+      "There is no universal guaranteed shelf life because cement condition depends on packaging integrity, humidity, and storage discipline. Manufacturer and industry guidance generally advises using fresh stock promptly after its manufacturing date, as cement performance gradually declines with moisture exposure. If UltraTech bags are stored for an extended period or show hard lumps, have a qualified engineer evaluate or test them before structural use.",
     linkText: "Read storage & freshness rules",
     linkHref: "/guides#check-and-store-ultratech",
   },

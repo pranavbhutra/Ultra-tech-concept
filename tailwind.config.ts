@@ -15,7 +15,7 @@ const config: Config = {
           black: "#111111",
           "off-white": "#FAF8F2",
           "concrete-grey": "#E9E7E1",
-          "warm-grey": "#686868",
+          "warm-grey": "#575757",
           "warm-border": "#DDDAD0",
           surface: "#FFFFFF",
           "surface-alt": "#E9E7E1",

@@ -141,10 +141,10 @@ export function ConsultationForm() {
     >
       <div className="border-b border-brand-warm-border pb-5">
         <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey">
-          Consultation Request
+          Demo Enquiry Flow
         </p>
         <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-brand-black">
-          Tell us about your home project
+          UltraTech cement expert consultation — Demo Form
         </h2>
       </div>
 

@@ -6,11 +6,28 @@ export const BRAND_CONFIG = {
   /** [VERIFY FACT] Confirm official tagline on ultratechcement.com */
   officialTaglinePlaceholder: "Ghar Ek, Mauka Ek",
   /** Matches the real UltraTech consultation flow wording when verified */
-  consultationCta: "Get Expert Consultation",
-  requestConsultationCta: "Request Free Expert Consultation",
+  consultationCta: "Explore Official Guidance",
+  requestConsultationCta: "Preview Consultation Request Concept",
   siteUrl:
-    process.env.NEXT_PUBLIC_SITE_URL || "https://ultratech-concept.vercel.app",
+    process.env.NEXT_PUBLIC_SITE_URL || "https://ultratechconcept.vercel.app",
   lastUpdated: "December 2026",
+  /** Machine-readable dates used only in JSON-LD (never shown as a byline) */
+  publishedISO: "2026-12-02",
+  modifiedISO: "2026-12-04",
+  /** Short entity name used consistently across schema, metadata and llms.txt */
+  entityName: "Pehle Poochho. Phir Banaao.",
+  entityAlternateNames: [
+    "Pehle Poochho Phir Banaao",
+    "UltraTech Cement Concept Guide",
+    "UltraTech Concept",
+  ],
+  /**
+   * Profiles that belong to THIS student project (LinkedIn, Instagram, GitHub,
+   * YouTube...). Add them here and they flow into Organization.sameAs and the
+   * footer automatically. Leave empty until real profiles exist — never put
+   * UltraTech's own accounts here.
+   */
+  projectProfiles: [] as readonly string[],
   footerDisclaimer:
     "Student project. Not affiliated with or endorsed by UltraTech Cement.",
   footerPrivacyNote:

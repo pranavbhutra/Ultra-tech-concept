@@ -19,7 +19,7 @@ test.describe("Contact consultation form", () => {
   }) => {
     await page.goto("/contact");
 
-    await page.getByRole("button", { name: /Get Expert Consultation/i }).click();
+    await page.getByRole("button", { name: /Consultation Demo/i }).click();
 
     await expect(page.locator("#err-name")).toBeVisible();
     await expect(page.locator("#err-mobile")).toBeVisible();
@@ -35,13 +35,13 @@ test.describe("Contact consultation form", () => {
       .fill("Which cement and curing schedule should I discuss for a G+1 slab?");
     await page.locator("#contact-consent").check();
 
-    await page.getByRole("button", { name: /Get Expert Consultation/i }).click();
+    await page.getByRole("button", { name: /Consultation Demo/i }).click();
     await expect(page.locator("#err-mobile")).toContainText(
       "Enter a valid 10-digit Indian mobile number."
     );
 
     await page.locator("#contact-mobile").fill("9876543210");
-    await page.getByRole("button", { name: /Get Expert Consultation/i }).click();
+    await page.getByRole("button", { name: /Consultation Demo/i }).click();
 
     const status = page.getByRole("status");
     await expect(status).toBeVisible();

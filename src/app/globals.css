@@ -29,18 +29,77 @@
     overflow-x: clip;
   }
 
+  ::selection {
+    background-color: #ffd000;
+    color: #111111;
+  }
+
   a:focus-visible,
   button:focus-visible,
   input:focus-visible,
   select:focus-visible,
-  textarea:focus-visible {
+  textarea:focus-visible,
+  summary:focus-visible {
     outline: 2px solid #111111;
     outline-offset: 3px;
+  }
+
+  /* Native <details> marker is replaced by our own chevron */
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey;
+  }
+
+  .eyebrow-light {
+    @apply text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-yellow;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-brand-yellow px-3 py-1 text-[11px] font-extrabold uppercase tracking-[0.16em] text-brand-black;
+  }
+
+  .card {
+    @apply rounded-2xl border border-brand-warm-border bg-brand-surface shadow-[0_1px_2px_rgba(17,17,17,0.04)];
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-black/40 hover:shadow-[0_10px_30px_-12px_rgba(17,17,17,0.25)];
+  }
+
+  .link-u {
+    @apply font-bold text-brand-black underline decoration-brand-yellow decoration-2 underline-offset-4 transition-colors hover:text-brand-warm-grey;
+  }
+
+  .section-y {
+    @apply py-14 sm:py-20;
+  }
+
+  .h2 {
+    @apply text-3xl font-extrabold leading-[1.1] tracking-tight text-brand-black sm:text-4xl;
+  }
+
+  .lead {
+    @apply text-base leading-relaxed text-brand-warm-grey sm:text-lg;
   }
 }
 
 @layer utilities {
   .editorial-grid-line {
     border-color: #dddad0;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }

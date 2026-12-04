@@ -48,17 +48,17 @@ export function FaqAccordion() {
       {/* Category Jump Bar */}
       <nav
         aria-label="FAQ categories"
-        className="border border-brand-warm-border bg-brand-surface p-5"
+        className="card p-5"
       >
-        <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey">
-          Jump to Category (20 Questions)
+        <p className="eyebrow">
+          Jump to category (20 questions)
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {FAQ_CATEGORIES.map((cat) => (
             <li key={cat.id}>
               <a
                 href={`#${cat.id}`}
-                className="inline-flex items-center gap-2 border border-brand-warm-border bg-brand-off-white px-3 py-2 text-xs font-bold text-brand-black transition-colors hover:border-brand-black hover:bg-brand-yellow/30"
+                className="inline-flex items-center gap-2 rounded-full border border-brand-warm-border bg-brand-off-white px-3.5 py-1.5 text-xs font-bold text-brand-black transition-colors hover:border-brand-black hover:bg-brand-yellow/30"
               >
                 <span className="text-brand-warm-grey">{cat.number}</span>
                 <span>{cat.title}</span>
@@ -79,7 +79,7 @@ export function FaqAccordion() {
             className="scroll-mt-24"
           >
             <div className="mb-4 border-l-4 border-brand-yellow pl-4">
-              <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-warm-grey">
+              <p className="eyebrow">
                 Category {category.number}
               </p>
               <h2
@@ -93,7 +93,7 @@ export function FaqAccordion() {
               </p>
             </div>
 
-            <div className="divide-y divide-brand-warm-border border-y border-brand-warm-border bg-brand-surface">
+            <div className="card divide-y divide-brand-warm-border overflow-hidden">
               {items.map((faq) => {
                 globalIndex += 1;
                 const currentIdx = globalIndex;
@@ -133,7 +133,7 @@ export function FaqAccordion() {
                         </span>
                         <span
                           aria-hidden="true"
-                          className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border transition-all duration-200 ${
+                          className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all duration-200 ${
                             isOpen
                               ? "border-brand-black bg-brand-black text-brand-yellow"
                               : "border-brand-warm-border bg-brand-off-white text-brand-black"

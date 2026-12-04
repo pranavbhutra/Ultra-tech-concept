@@ -100,6 +100,42 @@ export const SOURCE_REGISTER: SourceCitation[] = [
       "Official product enquiry, quality concern escalation, and home-building guidance channel.",
     accessedDate: "2 December 2026",
   },
+  {
+    id: "src-ut-foundations",
+    title: "Building Foundations for a House — Homebuilding Explained",
+    publisher: "UltraTech Cement Limited",
+    url: "https://www.ultratechcement.com/for-homebuilders/home-building-explained-single/descriptive-articles/building-foundations-for-a-house",
+    supports:
+      "Official UltraTech home-building guidance on residential foundations and structural preparation.",
+    accessedDate: "2 December 2026",
+  },
+  {
+    id: "src-ut-waterproofing",
+    title: "Cement Waterproofing and Its Types — Homebuilding Explained",
+    publisher: "UltraTech Cement Limited",
+    url: "https://www.ultratechcement.com/for-homebuilders/home-building-explained-single/descriptive-articles/cement-waterproofing-and-its-types",
+    supports:
+      "Official UltraTech guidance on moisture protection and waterproofing considerations for residential structures.",
+    accessedDate: "2 December 2026",
+  },
+  {
+    id: "src-bis-main",
+    title: "Bureau of Indian Standards (BIS)",
+    publisher: "Bureau of Indian Standards",
+    url: "https://www.bis.gov.in/",
+    supports:
+      "National standards body governing cement classifications, testing, and quality compliance in India.",
+    accessedDate: "2 December 2026",
+  },
+  {
+    id: "src-bis-services",
+    title: "BIS Standards Information Portal",
+    publisher: "Bureau of Indian Standards",
+    url: "https://www.services.bis.gov.in/",
+    supports:
+      "Official portal for verifying Indian Standards and applicable cement standard references.",
+    accessedDate: "2 December 2026",
+  },
 ];
 
 /**
