@@ -4,8 +4,8 @@ import { PASSAGES, countWords } from "@/content/passages";
 describe("AI-citable answer passages", () => {
   const passages = Object.values(PASSAGES);
 
-  it("defines all 14 passages", () => {
-    expect(passages).toHaveLength(14);
+  it("defines all 16 passages", () => {
+    expect(passages).toHaveLength(16);
   });
 
   it("keeps every passage in the 130-170 word citation sweet spot", () => {

@@ -413,7 +413,9 @@ export default async function CementForYourHomePage({
               "opc-vs-ppc",
               "foundation",
               "rcc-roof-slab",
+              "slab-casting",
               "plastering",
+              "prevent-dampness",
               "cement-grade",
             ]}
             title="Straight answers by stage"

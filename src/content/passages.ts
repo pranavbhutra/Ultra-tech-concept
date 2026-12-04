@@ -18,6 +18,8 @@ export type PassageId =
   | "opc-vs-ppc"
   | "foundation"
   | "rcc-roof-slab"
+  | "slab-casting"
+  | "prevent-dampness"
   | "plastering"
   | "cement-grade"
   | "check-quality"
@@ -104,6 +106,22 @@ export const PASSAGES: Record<PassageId, Passage> = {
     answer:
       "The cement for RCC construction and the roof slab is the type and grade named in your structural drawings, most often UltraTech OPC 43 or 53 grade for early strength or UltraTech PPC for dense long-term durability and lower heat of hydration. Reinforced Cement Concrete combines steel, which resists tension, with concrete, which resists compression, so columns, beams and slabs depend on correct mix proportions, steel placement and compaction. During a roof slab pour, use a mechanical needle vibrator to avoid honeycombing, keep the water-cement ratio exactly as specified, and schedule casting in cooler hours in hot weather. Curing then decides durability. IS 456:2000 sets a minimum of 7 days of continuous moist curing for OPC and 10 days for blended cements such as PPC, extended in hot, dry or windy weather. Start ponding promptly after initial set and remove shuttering only when your engineer approves.",
     sourceLabel: "IS 456:2000 and ultratechcement.com",
+    sourceUrl: UT_HOME,
+  },
+  "slab-casting": {
+    id: "slab-casting",
+    question: "Which cement is best for slab casting?",
+    answer:
+      "The cement for slab casting is the type and grade written in your structural drawings, most often UltraTech OPC 43 or 53 grade when early strength is wanted, or UltraTech PPC when dense long-term durability and lower heat of hydration matter more. Neither is universally better, because slab casting depends on the whole concrete mix, not only the cement bag. Confirm the mix grade, water-cement ratio and cement type with your structural engineer before the pour. On the day, keep reinforcement and cover blocks in place, compact the concrete with a needle vibrator to avoid honeycombing, and cast in cooler hours during hot weather. Then cure. IS 456:2000 requires at least 7 days of continuous moist curing for OPC and 10 days for blended cements such as PPC, longer in hot, dry or windy weather. Remove shuttering only when your engineer approves, and never add extra water to make the mix easier to place.",
+    sourceLabel: "IS 456:2000 and ultratechcement.com",
+    sourceUrl: UT_HOME,
+  },
+  "prevent-dampness": {
+    id: "prevent-dampness",
+    question: "How to prevent dampness in walls?",
+    answer:
+      "Dampness in walls is prevented by controlling moisture at its source and building a dense, well-cured wall, not by one product alone. Start below ground: your engineer may specify a damp-proof course at plinth level so groundwater cannot rise into brickwork. Use a well-designed cement mix, since UltraTech PPC forms a dense matrix that resists moisture when it is cured properly. Soak bricks before laying, keep mortar joints full, and cure plaster by gentle water spraying so it hardens without hairline cracks that let water in. On the roof, give the terrace a proper slope toward drains and keep wet areas such as bathrooms waterproofed. Check that external plaster, window sills and sunshades slope away from the wall. Store cement raised 150 to 200 mm off the floor and no more than 10 bags high, as IS 4082:1996 advises, because damp cement weakens the finished work. Ask your engineer to confirm each detail.",
+    sourceLabel: "IS 4082:1996 and ultratechcement.com",
     sourceUrl: UT_HOME,
   },
   plastering: {

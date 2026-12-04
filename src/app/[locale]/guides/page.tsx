@@ -165,7 +165,7 @@ export default async function GuidesPage({
 
         <section id="answers" className="scroll-mt-32 border-t border-brand-warm-border py-12">
           <AnswerPassages
-            ids={["check-quality", "store-cement", "material-checklist"]}
+            ids={["check-quality", "store-cement", "prevent-dampness", "material-checklist"]}
             title="Straight answers for the site"
             openFirst={false}
           />
